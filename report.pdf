@@ -1,0 +1,39 @@
+Trader Behavior Analysis Using Bitcoin Fear & Greed Index
+
+1. Introduction
+
+The cryptocurrency market is highly influenced by investor sentiment.
+This project analyzes how trader performance varies under different market sentiment conditions, specifically Fear and Greed.
+
+Two datasets were used: historical trader data from Hyperliquid and the Bitcoin Fear & Greed Index.
+
+2. Methodology
+
+The following steps were performed:
+
+Load trader and sentiment datasets
+
+Convert timestamps into readable dates
+
+Merge both datasets using the date column
+
+Perform profit analysis based on market sentiment
+
+Visualize trading patterns using charts
+
+Python libraries such as Pandas, Matplotlib, and Seaborn were used for data processing and visualization.
+
+3. Results
+
+The analysis revealed several patterns:
+
+• Traders tend to achieve higher profits during Greed market conditions.
+
+• Fear sentiment often correlates with increased trading losses.
+
+• Trading activity varies significantly depending on market sentiment.
+
+4. Conclusion
+
+Market sentiment plays a significant role in trader behavior and profitability.
+Understanding these patterns can help traders develop smarter strategies and manage risk more effectively.
